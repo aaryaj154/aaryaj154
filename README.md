@@ -25,7 +25,7 @@
 class Aarya:
     name       = "Aarya Jain"
     username   = "aaryaj154"
-    role       = "First-year Engineering Student"
+    role       = "Second-year Engineering Student"
     email      = "aaryaj154@gmail.com"
     languages  = ["Python", "SQL", "C", "C++"]
     interests  = ["Data Science", "Machine Learning", "Backend Dev"]
