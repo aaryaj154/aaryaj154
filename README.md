@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/aaryaj154">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=16A34A&center=true&vCenter=true&width=600&lines=First-year+Engineering+Student+%F0%9F%8E%93;Grinding+DSA+in+C%2B%2B+%F0%9F%94%A5;Python+%26+Data+with+Pandas+%26+NumPy+%F0%9F%93%8A;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=16A34A&center=true&vCenter=true&width=600&lines=Second-year+Engineering+Student+%F0%9F%8E%93;Grinding+DSA+in+C%2B%2B+%F0%9F%94%A5;Python+%26+Data+with+Pandas+%26+NumPy+%F0%9F%93%8A;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
