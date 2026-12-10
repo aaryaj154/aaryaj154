@@ -69,7 +69,8 @@ class Aarya:
 | 🔭 Project | 📄 Description | 🔗 Link |
 |:---|:---|:---:|
 | **Shape Detection Model** | Computer vision model to detect and classify geometric shapes | [View →](https://github.com/aaryaj154/shape-detection-model) |
-| **Offline Voice Assistant** | A fully offline voice assistant built with Python | [View →](https://github.com/aaryaj154/offline-voice-assistant) |
+| **VoxAI** | Offline desktop voice assistant | [View →](https://github.com/aaryaj154/VoxAI) |
+| **Smart Recipe Generator** | Interactive web app that suggests matching recipes based on available ingredients | [View →](https://github.com/aaryaj154/Recipe-generator) |
 
 </div>
 
