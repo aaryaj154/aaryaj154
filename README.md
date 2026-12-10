@@ -80,9 +80,9 @@ class Aarya:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aaryaj154&show_icons=true&theme=chartreuse-dark&bg_color=0d1117&border_color=16a34a&icon_color=16a34a&title_color=ffffff&text_color=9ca3af&hide_border=false&count_private=true" />
+<img height="180em" src="https://github-stats-alpha.vercel.app/api?username=aaryaj154&cc=0d1117&tc=ffffff&ic=16a34a&bc=16a34a" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaryaj154&layout=compact&theme=chartreuse-dark&bg_color=0d1117&border_color=16a34a&title_color=ffffff&text_color=9ca3af&hide_border=false" />
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aaryaj154&layout=compact&theme=chartreuse-dark&bg_color=0d1117&border_color=16a34a&title_color=ffffff&text_color=9ca3af&hide_border=false" />
 
 <br/>
 
@@ -90,11 +90,32 @@ class Aarya:
 
 </div>
 
+---
+
+## 🧠 LeetCode Stats
+
+## 🧠 LeetCode Stats
+
+<div align="center">
+
+[![LeetCode Contest Rating](https://img.shields.io/badge/Contest_Rating-1468_(Max:_1500)-0d1117?style=for-the-badge&logo=leetcode&logoColor=16a34a&labelColor=0d1117&color=16a34a)](https://leetcode.com/u/aaryajn/)
+[![LeetCode Global Rank](https://img.shields.io/badge/Global_Rank-%23281,975-0d1117?style=for-the-badge&logo=leetcode&logoColor=16a34a&labelColor=0d1117&color=16a34a)](https://leetcode.com/u/aaryajn/)
+
+<br/>
+
+<a href="https://leetcode.com/u/aaryajn/">
+  <img src="https://leetcard.jacoblin.cool/aaryajn?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Solved & Heatmap" />
+</a>
+
+</div>
+
+---
+
 ## 📊 My Contribution Graph
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aaryaj154&bg_color=0d1117&color=16a34a&line=16a34a&point=22c55e&area=true&hide_border=false&border_color=16a34a&title_color=ffffff" />
+<img width="100%" src="https://ghchart.rshah.org/16a34a/aaryaj154" alt="Aarya's GitHub Contribution Chart" />
 
 </div>
 
@@ -106,6 +127,8 @@ class Aarya:
 
 [![Email](https://img.shields.io/badge/Email-aaryaj154%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=16a34a)](mailto:aaryaj154@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-aaryaj154-0d1117?style=for-the-badge&logo=github&logoColor=16a34a)](https://github.com/aaryaj154)
+[![LeetCode](https://img.shields.io/badge/LeetCode-aaryajn-0d1117?style=for-the-badge&logo=leetcode&logoColor=16a34a)](https://leetcode.com/u/aaryajn/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-0d1117?style=for-the-badge&logo=codeforces&logoColor=16a34a)](https://codeforces.com/profile/aaryajn/)
 
 </div>
 
